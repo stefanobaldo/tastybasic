@@ -8,3 +8,6 @@ diskdefs
 *.obj
 .idea
 .DS_Store
+
+# The prebuilt CP/M binary this fork adds (see prebuilt/README.md).
+!prebuilt/*.com
